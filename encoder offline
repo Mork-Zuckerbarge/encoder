@@ -1,0 +1,5 @@
+python3 -m pip install --user base58
+
+-disconnect internet-
+
+python3 -c 'import json,base58; s="xxxxxx"; print(json.dumps(list(base58.b58decode(s))))'
